@@ -5,14 +5,13 @@ import subprocess
 import sys
 from datetime import datetime
 
-# Clear the terminal screen
 subprocess.call("clear", shell=True)
 
-# Ask for the target host
+
 remoteServer = input("Enter a remote host to scan: ")
 
 try:
-    # Convert hostname into IP address
+    
     remoteServerIP = socket.gethostbyname(remoteServer)
 
     # Display scanning information
